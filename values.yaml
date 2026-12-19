@@ -9,7 +9,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/catalog-backend
-  tag: development-f1f3bc8
+  tag: development-d76f858
 networkPolicy:
   allowedServices:
     - user-backend
